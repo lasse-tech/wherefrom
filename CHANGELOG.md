@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.1.1] - 2026-12-20
+
+### Changed
+- Retail interface 120107 (12.1.7)
+
+### Fixed
+- Releases reach CurseForge: the packager uploads there itself, like to Wago
+
 ## [1.1.0] - 2026-11-06
 
 ### Added
